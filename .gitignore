@@ -1,0 +1,39 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Generated & private audio files
+generated_audio/*
+!generated_audio/.gitkeep
+*.tmp.wav
+*.tmp.mp3
+
+# Logs
+*.log
+logs/
+
+# macOS / IDE metadata
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
