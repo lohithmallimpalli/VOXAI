@@ -170,16 +170,8 @@ streamlit run app.py
 
 The app opens in your browser (typically `http://localhost:8501`).
 
-## 11. Screenshots
 
-> Capture real screenshots from your running app and place them in `docs/screenshots/`:
-
-- `docs/screenshots/home_dashboard.png` — *Home Dashboard (pending capture)*
-- `docs/screenshots/voice_assistant.png` — *Voice Assistant with transcription & playback (pending capture)*
-- `docs/screenshots/conversation_history.png` — *Conversation History view (pending capture)*
-- `docs/screenshots/performance_analytics.png` — *Performance Analytics Plotly dashboard (pending capture)*
-
-## 12. Latency Measurement Methodology
+## 11. Latency Measurement Methodology
 
 Every pipeline run uses `time.perf_counter()` (monotonic high-resolution clock):
 
@@ -194,7 +186,7 @@ Every pipeline run uses `time.perf_counter()` (monotonic high-resolution clock):
 - **Overhead (`overhead_ms`):** `max(0, wall_clock_ms - total_stage_ms)`, capturing validation, temp-file I/O, and client/network overhead.
 - **Bottleneck Stage:** Stage with the highest average share of `total_stage_ms` across successful runs.
 
-## 13. Actual Performance Results
+## 12. Actual Performance Results
 
 *No live OpenAI API benchmark has been executed yet because `OPENAI_API_KEY` is not configured in this environment.* After adding your key to `.env`, run a clear voice clip in VOXAI and record the real measured values from the **Performance Analytics** page below:
 
@@ -202,7 +194,7 @@ Every pipeline run uses `time.perf_counter()` (monotonic high-resolution clock):
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Pending live run* | `gpt-transcribe` | `gpt-6-luna` | `gpt-4o-mini-tts` | — | — | — | — | — | — |
 
-## 14. Error Handling
+## 13. Error Handling
 
 VOXAI handles all common user and API failure modes without crashing:
 
@@ -219,7 +211,7 @@ VOXAI handles all common user and API failure modes without crashing:
 | TTS failure | Preserves and displays the real LLM text response with warning |
 | Browser audio playback error | Gracefully falls back while keeping download button active |
 
-## 15. Testing Instructions
+## 14. Testing Instructions
 
 Automated unit tests mock external OpenAI API calls so they run instantly without paid API credits:
 
@@ -239,7 +231,7 @@ All four Streamlit pages and navigation flows were also smoke-tested headlessly 
 3. Click **Process Audio** and confirm real transcription, real LLM response, audio playback, download, history persistence, and Plotly latency charts.
 
 
-## 16. Future Improvements
+## 15. Future Improvements
 
 - Streaming full-duplex voice conversations over the OpenAI Realtime WebSocket API (eliminating sequential REST round-trips).
 - Optional persistent SQLite/JSON conversation export (opt-in, git-ignored).
@@ -247,8 +239,8 @@ All four Streamlit pages and navigation flows were also smoke-tested headlessly 
 - Optional `ffmpeg`-backed waveform rendering for compressed formats (MP3/M4A/OGG/WebM).
 - Multi-language selector and automatic response language matching.
 
-## 18. Developer Information
+## 16. Developer Information
 
 - **Project:** VOXAI — Intelligent Voice Assistant 
-- **Developer:** Mallimpalli Lohith
+- **Developer:** Lohith Mallimpalli
 
