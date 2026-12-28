@@ -238,11 +238,8 @@ All four Streamlit pages and navigation flows were also smoke-tested headlessly 
 2. Record or upload a clear 3–5 second question (e.g., *"What are three key principles of good API design?"*).
 3. Click **Process Audio** and confirm real transcription, real LLM response, audio playback, download, history persistence, and Plotly latency charts.
 
-## 16. Demo Video
 
-- **Demo Video Link:** *[Add recorded end-to-end demo link here]*
-
-## 17. Future Improvements
+## 16. Future Improvements
 
 - Streaming full-duplex voice conversations over the OpenAI Realtime WebSocket API (eliminating sequential REST round-trips).
 - Optional persistent SQLite/JSON conversation export (opt-in, git-ignored).
@@ -252,7 +249,6 @@ All four Streamlit pages and navigation flows were also smoke-tested headlessly 
 
 ## 18. Developer Information
 
-- **Project:** VOXAI — Intelligent Voice Assistant (AI Internship Assignment)
-- **Developer:** *[Your Name]*
-- **GitHub:** *[Your GitHub Profile URL]*
-- **Email / LinkedIn:** *[Your Contact Info]*
+- **Project:** VOXAI — Intelligent Voice Assistant 
+- **Developer:** Mallimpalli Lohith
+
